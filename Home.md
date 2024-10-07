@@ -1,1 +1,26 @@
-Welcome to the hpcusers wiki!
+# UW SPH High Performance Computing
+
+The SPH High Performance Computing system supports both interactive and batch computing workloads.
+
+## FAQ
+
+
+## Getting Help
+
+## Additional Resources
+
+### Unix / Linux
+
+* [UNIX / Linux Tutorial for Beginners](http://www.ee.surrey.ac.uk/Teaching/Unix/)
+* [The Unix Shell](https://swcarpentry.github.io/shell-novice/)
+
+### Conda (including Anaconda and Miniconda)
+
+* [Conda User Guide](https://docs.conda.io/projects/conda/en/latest/user-guide/index.html)
+* [Using Bioconda](https://bioconda.github.io/)
+
+### R
+
+* [The R Manuals](https://cran.r-project.org/manuals.html)
+* [R Documentation](https://www.rdocumentation.org/)
+* [R Studio: Online Learning](https://www.rstudio.com/online-learning/)

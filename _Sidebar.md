@@ -1,1 +1,7 @@
 * [Home](https://github.com/uwsph/hpcusers/wiki)
+* [Getting Started](https://github.com/uwsph/hpcusers/wiki/Getting-Started)
+* [Open OnDemand](https://github.com/uwsph/hpcusers/wiki/Open-OnDemand)
+* [Scheduling Jobs](https://github.com/uwsph/hpcusers/wiki/Scheduling-Jobs)
+* [Data Management](https://github.com/uwsph/hpcusers/wiki/Data-Management)
+* [Monitoring Usage](https://github.com/uwsph/hpcusers/wiki/Monitoring-Usage)
+* [Software](https://github.com/uwsph/hpcusers/wiki/Software)

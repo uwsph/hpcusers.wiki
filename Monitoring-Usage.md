@@ -12,9 +12,13 @@ The "jobstats" group of tools, show usage both during and after a job has run. T
 
 The "jobstats" command line tool will show you a text based overview of your job's CPU and RAM usage. It'll also perform basic analysis, comparing the usage with your requested resources. For example, lets look up the usage for job ID 208:
 
+1. Connect to the cluster's login node via SSH or use the Shell Access feature in Open OnDemand.
+2. From the prompt, we can run the "jobstats" utility:
 ```bash
 /opt/jobstats/bin/jobstats 208
 ```
+
+The utility will generate an output similar to the one below. At the top, is an overview of the requested resources for the job, runtime information, etc. Following that is overall summary of usage, along with a more detailed breakdown. Finally, at the end are some notes about the usage. For example, is the job only using a single CPU core, etc. If you want to know more about the usage, you can follow the link to OnDemand, where you can view the data in graph.
 
 ```
 ================================================================================

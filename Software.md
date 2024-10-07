@@ -1,0 +1,1 @@
+What software and tools are installed?

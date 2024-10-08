@@ -21,14 +21,14 @@ In addition to knowing the resource requirements of your job, you'll also need t
 
 Slurm's interactive and batch tools share common arguments for specifying job parameters.
 
-| Argument | Definition |
-|----------|------------|
-| -A       | Account. This is the lab, person, or research group that is paying for the computing resources. |
-| -p       | Partition (sometimes called a queue). What type of computing hardware do you need? Lots of memory, GPU, etc? |
-| -N       | Nodes. This is the number of nodes you want the job spread across. For most interactive work, that would be 1 |
-| -c       | Cores. The number of CPU cores your job needs to run on. For a serial task, this is typically a single core. For parallel tasks, this could be as many as your job can efficiently use. |
-| --mem    | Memory or RAM. Specify the amount you need in (M)egabytes or (G)igabytes. |
-| -t       | Time. The maximum runtime for the job. Time can be selected using hours:minutes:seconds, days-hours, or minutes. |
+| Argument            | Definition |
+|---------------------|------------|
+| -A, --account       | Account. This is the lab, person, or research group that is paying for the computing resources. |
+| -p, --partition     | Partition (sometimes called a queue). What type of computing hardware do you need? Lots of memory, GPU, etc? |
+| -N, --nodes         | Nodes. This is the number of nodes you want the job spread across. For most interactive work, that would be 1 |
+| -c, --cpus-per-task | Cores. The number of CPU cores your job needs to run on. For a serial task, this is typically a single core. For parallel tasks, this could be as many as your job can efficiently use. |
+| --mem              | Memory or RAM. Specify the amount you need in (M)egabytes or (G)igabytes. |
+| -t, --time         | Time. The maximum runtime for the job. Time can be selected using hours:minutes:seconds, days-hours, or minutes. |
 
 ## Interactive
 
@@ -54,4 +54,38 @@ jtyocum@sph-n01:~$
 > [!NOTE]
 > For long running (several days or weeks) batch jobs, your job should be designed to save checkpoints that it can resume from. That way, in the event the job is terminated due resource usage, node crash, etc. you don't lose all of your work.
 
+Batch jobs are run without user interaction. Once the job is submitted the scheduler, the system will run it as soon as the necessary resources become available. When the job completes, you'll receive a notification that the job has finished.
+
+With Slurm, batch jobs are run using the "sbatch" command. The batch job be defined using a special shell script, that defines the resources required, any environment setup, and then runs your task (which is likely in the form of another script).
+
+When running a batch job, the job definition script, should be in the same location as your job's other files. This will make paths easier. For example, lets run a job that gets the hostname of a single compute node (node that runs the job). We'd like to run this job under the "sph" account, on the "12c128g" partition, the task only needs a single node, and minimal memory.
+
+1. Within our home directory, create a folder for the job, and change into it.
+```bash
+mkdir nodehostname
+cd nodehostname
+```
+2. Using nano, or some other text editor create the job definition, `singlenodehostname.slurm`. The script will contain the following:
+```bash
+#!/bin/bash
+#SBATCH --job-name=singlenodehostname
+#SBATCH --account=sph
+#SBATCH --partition=12c128g
+#SBATCH --nodes=1
+#SBATCH --ntasks-per-node=1
+#SBATCH --cpus-per-task=1
+#SBATCH --mem=1G
+#SBATCH --time=00:00:30
+
+hostname >> hostname.out
+```
+3. Submit the job to the scheduler
+```bash
+sbatch singlenodehostname.slurm
+```
+
 # Managing Jobs
+
+## Via CLI (SSH)
+
+## Via OnDemand (Web Interface)

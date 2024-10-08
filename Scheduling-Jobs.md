@@ -97,6 +97,15 @@ slurm-213.out
 
 # Managing Jobs
 
+Once a job has been submitted, you can monitor the status, cancel it, or terminate it after execution begins. For example, if you have a job that fails to exit when completed, it will continue to tie up resources until the maximum runtime is reached. However, you can terminate it manually, to free up those resources.
+
 ## Via CLI (SSH)
 
 ## Via OnDemand (Web Interface)
+
+Through OnDemand, you can quickly view the status of any jobs that are pending execution and are currently in progress. Here's how:
+
+1. Login to Open OnDemand
+2. Go to the Jobs menu, and select "Active Jobs"
+3. If you have many jobs, you may need to use the "Filter" field to shorten the list.
+4. The status of each job is listed under the "Status" column. If you wish to terminate a job, simply click the red trash can icon, to terminate the job.

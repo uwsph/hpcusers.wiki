@@ -33,3 +33,4 @@ The SPH High Performance Computing system supports both interactive and batch co
 ### Apptainer
 
 * [Quick Start](https://apptainer.org/docs/user/main/quick_start.html)
+* [Reproducible computational environments using containers](https://carpentries-incubator.github.io/apptainer-introduction/)

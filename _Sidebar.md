@@ -4,4 +4,6 @@
 * [Scheduling Jobs](https://github.com/uwsph/hpcusers/wiki/Scheduling-Jobs)
 * [Data Management](https://github.com/uwsph/hpcusers/wiki/Data-Management)
 * [Monitoring Usage](https://github.com/uwsph/hpcusers/wiki/Monitoring-Usage)
+  * [Disk Space](https://github.com/uwsph/hpcusers/wiki/Monitoring-Usage#disk-space)
+  * [CPU & RAM Utilization](https://github.com/uwsph/hpcusers/wiki/Monitoring-Usage#cpu--ram-utilization)
 * [Software](https://github.com/uwsph/hpcusers/wiki/Software)

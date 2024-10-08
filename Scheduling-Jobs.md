@@ -8,7 +8,11 @@ Ideally, you should aim to work towards converting as many of your tasks to batc
 
 **Account:** An account represents a group or user, and the cluster capacity they have purchased.
 
-**Partition:** A logical group of cluster nodes. These are either a class of node, or specific hardware configuration.
+**Partition:** A logical group of cluster nodes. These are either a class of node, or specific hardware configuration. This is sometimes called a queue.
+
+**JOBID:** Every job is assigned a unique ID number. This ID can be used for checking job status, resource usage, or managing the job.
+
+**Node:** A single computer or server within the cluster.
 
 # Scheduling a Job
 

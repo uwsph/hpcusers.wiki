@@ -5,6 +5,8 @@
   * [Scheduling a Job](https://github.com/uwsph/hpcusers/wiki/Scheduling-Jobs#scheduling-a-job)
   * [Managing Jobs](https://github.com/uwsph/hpcusers/wiki/Scheduling-Jobs#managing-jobs)
 * [Data Management](https://github.com/uwsph/hpcusers/wiki/Data-Management)
+  * [Storage Locations](https://github.com/uwsph/hpcusers/wiki/Data-Management#storage-locations)
+  * [Transferring Data](https://github.com/uwsph/hpcusers/wiki/Data-Management#transferring-data)
 * [Monitoring Usage](https://github.com/uwsph/hpcusers/wiki/Monitoring-Usage)
   * [Disk Space](https://github.com/uwsph/hpcusers/wiki/Monitoring-Usage#disk-space)
   * [CPU & RAM Utilization](https://github.com/uwsph/hpcusers/wiki/Monitoring-Usage#cpu--ram-utilization)

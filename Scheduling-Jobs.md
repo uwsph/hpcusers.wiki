@@ -34,7 +34,20 @@ Slurm's interactive and batch tools share common arguments for specifying job pa
 
 As the name implies, interactive jobs, are jobs where you will be sitting at the computer working with the application. Typical cases are, interactive data analysis or data exploration, running software that has a graphical interface, and software / code development. When selecting resources for an interactive job, pay careful attention to the selected runtime. Try to avoid setting the value too high, if you forget to fully exit your interactive session, your job may tie up resources that other users could use.
 
-Interactive jobs are started using the "salloc" command.
+Interactive jobs are started using the "salloc" command. For example, lets run a job under the "sph" account, on the "12c128g" partition, with 1 node, 1 CPU core, 1GB of RAM, and a max runtime of 1 hour.
+
+```bash
+salloc -A sph -p 12c128g -N 1 -c 1 --mem 1G -t 1:00:00
+```
+
+After running the command, you should see something like:
+
+```
+salloc: Granted job allocation 212
+salloc: Waiting for resource configuration
+salloc: Nodes sph-n01 are ready for job
+jtyocum@sph-n01:~$
+```
 
 ## Batch
 

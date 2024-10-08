@@ -2,10 +2,16 @@
 
 [Click Here](https://ondemand.hpc.sph.washington.edu) to access OnDemand (Husky OnNet required).
 
-# File Manager
+# Features
 
-# Interactive Apps
+## File Manager (Files)
 
-# Shell Access
+The integrated file manager allows you to transfer files, change permissions, edit text documents, and much more. In addition, the system supports working with remotely hosted files, through an integration with rclone.
 
-# Job Status
+## Interactive Apps
+
+Directly from your browser, you can launch a virtual desktop, R Studio Server, and Jupyter Notebook.
+
+## Shell Access (Clusters > Shell Access)
+
+## Job Status (Jobs > Active Jobs)

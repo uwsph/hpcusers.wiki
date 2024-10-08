@@ -129,6 +129,14 @@ The "ST" column is the job status. There are many status codes, here are the mos
 | OOM    | Out of Memory. The job hit the memory limit. |
 | TO     | Timed out. The job hit the maximum runtime. |
 
+### Canceling a Job (scancel)
+
+Jobs can be cancelled using the `scancel` command. The command can be used to terminate a running job, or to cancel one that hasn't begun execution. For example, lets terminate the job with ID 208:
+
+```bash
+scancel --me 208
+```
+
 ## Via OnDemand (Web Interface)
 
 Through OnDemand, you can quickly view the status of any jobs that are pending execution and are currently in progress. Here's how:

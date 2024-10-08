@@ -15,6 +15,15 @@ This will give you an output that looks like:
 ```
 19M     /home/users/jtyocum/TEST/
 ```
+Alternatively, if you'd like to get a breakdown of the usage within the first-level of that directory, you could add an "*" to the path:
+```bash
+du -hs /home/users/jtyocum/TEST/*
+```
+Which would give an output that looks like:
+```
+4.0K    /home/users/jtyocum/TEST/2024_inventory.yml
+19M     /home/users/jtyocum/TEST/ansible_playbooks
+```
 
 ## User Quota
 

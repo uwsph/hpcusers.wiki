@@ -4,7 +4,7 @@
   * [File Manager](https://github.com/uwsph/hpcusers/wiki/Open-OnDemand#file-manager-files)
   * [Interactive Apps](https://github.com/uwsph/hpcusers/wiki/Open-OnDemand#interactive-apps)
   * [Shell Access](https://github.com/uwsph/hpcusers/wiki/Open-OnDemand#shell-access-clusters--shell-access)
-  * [Job Status](https://github.com/uwsph/hpcusers/wiki/Open-OnDemand#job-status-jobs--active-jobs)
+  * [Jobs](https://github.com/uwsph/hpcusers/wiki/Open-OnDemand#jobs)
 * [Scheduling Jobs](https://github.com/uwsph/hpcusers/wiki/Scheduling-Jobs)
   * [Scheduling a Job](https://github.com/uwsph/hpcusers/wiki/Scheduling-Jobs#scheduling-a-job)
   * [Managing Jobs](https://github.com/uwsph/hpcusers/wiki/Scheduling-Jobs#managing-jobs)

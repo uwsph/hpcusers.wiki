@@ -4,6 +4,12 @@ Ideally, you should aim to work towards converting as many of your tasks to batc
 
 # Terms
 
+**Slurm:** This is the job scheduler or workload manager our cluster uses.
+
+**Account:** An account represents a group or user, and the cluster capacity they have purchased.
+
+**Partition:** A logical group of cluster nodes. These are either a class of node, or specific hardware configuration.
+
 # Scheduling a Job
 
 **IMPORTANT:** When scheduling a compute job, you must specify the amount CPU/Memory your job will require. If your job exceeds those limits, the scheduler may terminate your job without warning.

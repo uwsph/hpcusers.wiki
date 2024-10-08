@@ -101,6 +101,34 @@ Once a job has been submitted, you can monitor the status, cancel it, or termina
 
 ## Via CLI (SSH)
 
+For these examples, we'll assume you are logged into the cluster via SSH or the OnDemand Shell Access.
+
+### Job Status (squeue)
+
+To view the status of jobs, use the `squeue` command. To filter the view down, you can use the `--me` argument to only list your jobs. Here's example:
+
+```bash
+squeue --me
+```
+
+This will produce an output that looks something like:
+
+```
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+               214   12c128g sys/dash  jtyocum  R       0:13      1 sph-n01
+```
+
+The "ST" column is the job status. There are many status codes, here are the most common:
+
+| Status | Definition |
+|--------|------------|
+| R      | Running. The job is currently running on a node(s) |
+| CD     | Completed. The job has finished. |
+| CA     | Canceled. Either the user or an administrator terminated the job |
+| F      | Failed. The job returned a failure code. |
+| OOM    | Out of Memory. The job hit the memory limit. |
+| TO     | Timed out. The job hit the maximum runtime. |
+
 ## Via OnDemand (Web Interface)
 
 Through OnDemand, you can quickly view the status of any jobs that are pending execution and are currently in progress. Here's how:

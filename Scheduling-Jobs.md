@@ -83,6 +83,17 @@ hostname >> hostname.out
 ```bash
 sbatch singlenodehostname.slurm
 ```
+After a few moments, the terminal should output something like:
+```
+Submitted batch job 213
+```
+4. Once the job has completed, you should see the output within the job's directory.
+```
+jtyocum@sph-login0:~/nodehostname$ ls -1
+hostname.out
+singlenodehostname.slurm
+slurm-213.out
+```
 
 # Managing Jobs
 

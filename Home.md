@@ -1,6 +1,6 @@
 # UW SPH High Performance Computing
 
-The SPH High Performance Computing system supports both interactive and batch computing workloads.
+The SPH High Performance Computing system supports both interactive and batch computing workloads. Users can connect to the system either via SSH or through their web browser using Open OnDemand. The system is designed to meet the security needs of most research projects; however, researchers are encouraged to contact IT to verify the system will meet their needs.
 
 ## FAQ
 

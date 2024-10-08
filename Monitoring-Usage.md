@@ -4,6 +4,18 @@ The monitoring system tracks disk, cpu, and memory (RAM) utilization. Disk space
 
 ## Directory or File Size
 
+### Via CLI (SSH)
+
+1. Login to the cluster via SSH, or through the Open OnDemand Shell Access feature.
+2. Using the "du" utility, along with the file path you can get the size of a folder or file. However, to make the output much easier to understand we'll add the options "-hs", which gives a human readable summary. For example, to get the usage of the file "/home/users/jtyocum/TEST":
+```bash
+du -hs /home/users/jtyocum/TEST
+```
+This will give you an output that looks like:
+```
+19M     /home/users/jtyocum/TEST/
+```
+
 ## User Quota
 
 TODO: Will depend on production storage system.

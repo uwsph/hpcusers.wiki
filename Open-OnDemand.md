@@ -14,4 +14,6 @@ Directly from your browser, you can launch a virtual desktop, R Studio Server, a
 
 ## Shell Access (Clusters > Shell Access)
 
+Shell Access is a browser based SSH client. You can either access it from the Clusters menu, or from within Files. When accessed from Files, the session will place you in the directory you have navigated to.
+
 ## Job Status (Jobs > Active Jobs)

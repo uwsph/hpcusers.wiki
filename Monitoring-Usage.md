@@ -2,6 +2,16 @@ The monitoring system tracks disk, cpu, and memory (RAM) utilization. Disk space
 
 # Disk Space
 
+## Directory or File Size
+
+## User Quota
+
+TODO: Will depend on production storage system.
+
+## Group Quota
+
+TODO: Will depend on production storage system.
+
 # CPU & RAM Utilization
 
 ## Usage by Job

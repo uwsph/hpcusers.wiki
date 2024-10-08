@@ -36,5 +36,5 @@ Using the SFTP client of your choice (we typically use WinSCP or CyberDuck), you
 
 Below are some tutorials / guides for common desktop SFTP clients:
 
-* [Cyberduck Quick Reference](https://trac.cyberduck.io/raw-attachment/wiki/help/en/Cyberduck%20Quick%20Reference.pdf)
+* [Cyberduck User Docs](https://docs.cyberduck.io/)
 * [WinSCP Quick Start Guide](https://winscp.net/eng/docs/getting_started)

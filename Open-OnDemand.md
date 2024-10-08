@@ -35,3 +35,7 @@ Shell Access is a browser based SSH client. You can either access it from the Cl
 ## Jobs
 
 The Jobs menu has tools for monitoring your jobs, and creating new batch jobs from templates.
+
+### Active Jobs
+
+### Jobs Composer

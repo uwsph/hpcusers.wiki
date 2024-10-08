@@ -18,6 +18,7 @@ In order to access remote file systems / services from within OnDemand, you must
 rclone config
 ```
 3. This will bring you into a text menu. rclone supports a wide variety of services. You'll find details on how to configure each of them, in their [setup guide](https://rclone.org/docs/#configure).
+4. Once configured, you'll see the remote system listed within the Files menu. Select it, to access that system.
 
 ## Interactive Apps
 

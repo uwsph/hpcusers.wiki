@@ -17,6 +17,7 @@ The SPH High Performance Computing system supports both interactive and batch co
 ### Slurm
 
 * [Slurm Manuals](https://slurm.schedmd.com/man_index.html)
+* [Bioinformatics Workbook: SLURM](https://bioinformaticsworkbook.org/Appendix/Unix/01_slurm-basics.html)
 
 ### Conda (including Anaconda and Miniconda)
 

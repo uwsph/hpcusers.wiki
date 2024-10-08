@@ -6,9 +6,13 @@ The cluster's storage system is independent of other storage systems within SPH.
 
 Every user is given a home directory for storing their personal files. This directory is good for storing work that isn't part of a larger group. It's also the location where applications like OnDemand will store their user specific temporary data or log files.
 
-## Group or Project
+## Group or Project (/projects/YOURPROJECT)
+
+Groups can purchase storage for their use on the cluster. This space is for sharing files between group members. Internally, each group should develop a method for organizing their data, and code. If projects share some kind of base data, like genome data, they should be stored in a manner to avoid duplication.
 
 ## Scratch
+
+Scratch is temporary storage on the cluster. Its purpose is for holding data files that are either intermediate data or will only exist on the cluster for the duration of a job. You should not store data here long-term, as it'll be removed automatically after a period of inactivity.
 
 # Transferring Data
 

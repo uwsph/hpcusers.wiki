@@ -14,6 +14,10 @@ The SPH High Performance Computing system supports both interactive and batch co
 * [UNIX / Linux Tutorial for Beginners](http://www.ee.surrey.ac.uk/Teaching/Unix/)
 * [The Unix Shell](https://swcarpentry.github.io/shell-novice/)
 
+### Slurm
+
+* [Slurm Manuals](https://slurm.schedmd.com/man_index.html)
+
 ### Conda (including Anaconda and Miniconda)
 
 * [Conda User Guide](https://docs.conda.io/projects/conda/en/latest/user-guide/index.html)

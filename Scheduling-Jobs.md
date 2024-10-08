@@ -12,9 +12,13 @@ Ideally, you should aim to work towards converting as many of your tasks to batc
 
 # Scheduling a Job
 
-**IMPORTANT:** When scheduling a compute job, you must specify the amount CPU/Memory your job will require. If your job exceeds those limits, the scheduler may terminate your job without warning.
+**IMPORTANT:** When scheduling a compute job, you must specify the amount CPU, Memory (RAM), and runtime your job will require. If your job exceeds those limits, the scheduler will terminate your job without warning.
+
+In addition to knowing the resource requirements of your job, you'll also need to decide on the partition and account to run it under. When selecting a partition, it should best reflect the needs of the job. For example, if the job doesn't require a GPU, you should select a partition that doesn't include GPU nodes.
 
 ## Interactive
+
+As the name implies, interactive jobs, are jobs where you will be sitting at the computer working with the application. Typical cases are, interactive data analysis or data exploration, running software that has a graphical interface, and software / code development. When selecting resources for an interactive job, pay careful attention to the selected runtime. Try to avoid setting the value too high, if you forget to fully exit your interactive session, your job may tie up resources that other users could use.
 
 ## Batch
 

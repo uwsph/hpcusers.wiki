@@ -2,6 +2,12 @@ The cluster's storage system is independent of other storage systems within SPH.
 
 # Storage Locations
 
+## Home Directory
+
+## Group or Project
+
+## Scratch
+
 # Transferring Data
 
 When transferring data, you can either establish the connection from the cluster itself, or from a remote system into the cluster. If you're transferring files to another server, it may be best to establish the connection from the cluster. However, if you are transferring data that is on your desktop or laptop computer, it would be best to establish a connection to the cluster.

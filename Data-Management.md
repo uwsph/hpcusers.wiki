@@ -2,7 +2,9 @@ The cluster's storage system is independent of other storage systems within SPH.
 
 # Storage Locations
 
-## Home Directory
+## Home Directory (/home/user/YOURNETID)
+
+Every user is given a home directory for storing their personal files. This directory is good for storing work that isn't part of a larger group. It's also the location where applications like OnDemand will store their user specific temporary data or log files.
 
 ## Group or Project
 

@@ -10,7 +10,7 @@ The integrated file manager allows you to transfer files, change permissions, ed
 
 ## Interactive Apps
 
-Directly from your browser, you can launch a virtual desktop, R Studio Server, and Jupyter Notebook.
+Directly from your browser, you can launch a virtual desktop, R Studio Server, and Jupyter Notebook. After launching an interactive app, you'll find the running session under "My Interactive Sessions". If needed, you can close your browser window and resume right where you left off (unless the session has reached the maximum runtime requested).
 
 ## Shell Access (Clusters > Shell Access)
 

@@ -11,6 +11,6 @@
   * [Disk Space](https://github.com/uwsph/hpcusers/wiki/Monitoring-Usage#disk-space)
   * [CPU & RAM Utilization](https://github.com/uwsph/hpcusers/wiki/Monitoring-Usage#cpu--ram-utilization)
 * [Software](https://github.com/uwsph/hpcusers/wiki/Software)
-  * [Base Software](https://github.com/uwsph/hpcusers/wiki/Software#base-software)
+  * [Base](https://github.com/uwsph/hpcusers/wiki/Software#base)
   * [Modules](https://github.com/uwsph/hpcusers/wiki/Software#modules)
-  * [Containers](https://github.com/uwsph/hpcusers/wiki/Software#containers-apptainer)
+  * [Containers](https://github.com/uwsph/hpcusers/wiki/Software#containers)

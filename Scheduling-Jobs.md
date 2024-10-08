@@ -16,9 +16,23 @@ Ideally, you should aim to work towards converting as many of your tasks to batc
 
 In addition to knowing the resource requirements of your job, you'll also need to decide on the partition and account to run it under. When selecting a partition, it should best reflect the needs of the job. For example, if the job doesn't require a GPU, you should select a partition that doesn't include GPU nodes.
 
+## Common Arguments
+
+Slurm's interactive and batch tools share common arguments for specifying job parameters.
+
+| Argument | Definition |
+|----------|------------|
+| -A       | Account. This is the lab, person, or research group that is paying for the computing resources. |
+| -p       | Partition. What type of computing hardware do you need? Lots of memory, GPU, etc? |
+| -N       | Nodes. This is the number of nodes you want the job spread across. For most interactive work, that would be 1 |
+| -c       | Cores. The number of CPU cores your job needs to run on. For a serial task, this is typically a single core. For parallel tasks, this could be as many as your job can efficiently use. |
+| --mem    | Memory or RAM. Specify the amount you need in (M)egabytes or (G)igabytes. |
+
 ## Interactive
 
 As the name implies, interactive jobs, are jobs where you will be sitting at the computer working with the application. Typical cases are, interactive data analysis or data exploration, running software that has a graphical interface, and software / code development. When selecting resources for an interactive job, pay careful attention to the selected runtime. Try to avoid setting the value too high, if you forget to fully exit your interactive session, your job may tie up resources that other users could use.
+
+Interactive jobs are started using the "salloc" command.
 
 ## Batch
 

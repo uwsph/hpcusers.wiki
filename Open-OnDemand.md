@@ -38,4 +38,8 @@ The Jobs menu has tools for monitoring your jobs, and creating new batch jobs fr
 
 ### Active Jobs
 
-### Jobs Composer
+As the name implies, the Active Jobs feature shows you the active jobs on the cluster. This includes jobs that are waiting to run, and those that are currently running. In either case, you can view the requested resources, and if the job is running, the resource utilization.
+
+### Job Composer
+
+Using Job Composer, you can create a batch job using your browser. The composer supports creating templates, simplifying the process of running a similar job in the future. The first time you run the tool, it'll provide an overview of the user interface.

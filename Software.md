@@ -1,4 +1,4 @@
-The cluster has a selection of preinstalled software, ranging from data analysis tools to compilers. Software is installed in both the base system, as well as in some basic container images.
+The cluster has a selection of preinstalled software, ranging from data analysis tools to compilers. Software is installed into the base system, environment modules, and containers. Users and groups needing software that isn't already provided are encouraged to use containers to package their tools. Alternatively, you could install software directly into your home directory or project folder. If you'd like to see something added to the base system, or other managed software, please contact IT for assistance.
 
 # Base
 

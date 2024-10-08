@@ -24,6 +24,17 @@ When establishing an SFTP session from the cluster, it's best to do so from the 
 | `put -r dir_i_want` | Upload a directory (recursive upload) |
 | `quit`              | Exit the SFTP session |
 
-
-
 ## Transferring to the Cluster
+
+Using the SFTP client of your choice (we typically use WinSCP or CyberDuck), you'll want to establish an SFTP connection to the login node. Most desktop SFTP clients work the same, with a simple drag and drop interface, much like Windows Explorer. You'll find the connection settings below:
+
+* Protocol: SFTP
+* Host (or Server): login.hpc.sph.washington.edu
+* Port: 22
+* Username: UW NetID
+* Password: UW NetID Password
+
+Below are some tutorials / guides for common desktop SFTP clients:
+
+* [Cyberduck Quick Reference](https://trac.cyberduck.io/raw-attachment/wiki/help/en/Cyberduck%20Quick%20Reference.pdf)
+* [WinSCP Quick Start Guide](https://winscp.net/eng/docs/getting_started)

@@ -24,7 +24,7 @@ Slurm's interactive and batch tools share common arguments for specifying job pa
 | Argument | Definition |
 |----------|------------|
 | -A       | Account. This is the lab, person, or research group that is paying for the computing resources. |
-| -p       | Partition. What type of computing hardware do you need? Lots of memory, GPU, etc? |
+| -p       | Partition (sometimes called a queue). What type of computing hardware do you need? Lots of memory, GPU, etc? |
 | -N       | Nodes. This is the number of nodes you want the job spread across. For most interactive work, that would be 1 |
 | -c       | Cores. The number of CPU cores your job needs to run on. For a serial task, this is typically a single core. For parallel tasks, this could be as many as your job can efficiently use. |
 | --mem    | Memory or RAM. Specify the amount you need in (M)egabytes or (G)igabytes. |

@@ -4,6 +4,10 @@ Ideally, you should aim to work towards converting as many of your tasks to batc
 
 # Terms
 
-# Interactive
+# Scheduling a Job
 
-# Batch
+## Interactive
+
+## Batch
+
+# Managing Jobs

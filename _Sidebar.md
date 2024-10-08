@@ -2,6 +2,8 @@
 * [Getting Started](https://github.com/uwsph/hpcusers/wiki/Getting-Started)
 * [Open OnDemand](https://github.com/uwsph/hpcusers/wiki/Open-OnDemand)
 * [Scheduling Jobs](https://github.com/uwsph/hpcusers/wiki/Scheduling-Jobs)
+  * [Scheduling a Job](https://github.com/uwsph/hpcusers/wiki/Scheduling-Jobs#scheduling-a-job)
+  * [Managing Jobs](https://github.com/uwsph/hpcusers/wiki/Scheduling-Jobs#managing-jobs)
 * [Data Management](https://github.com/uwsph/hpcusers/wiki/Data-Management)
 * [Monitoring Usage](https://github.com/uwsph/hpcusers/wiki/Monitoring-Usage)
   * [Disk Space](https://github.com/uwsph/hpcusers/wiki/Monitoring-Usage#disk-space)

@@ -8,6 +8,17 @@
 
 The integrated file manager allows you to transfer files, change permissions, edit text documents, and much more. In addition, the system supports working with remotely hosted files, through an integration with rclone.
 
+### Remote File Services
+
+In order to access remote file systems / services from within OnDemand, you must first add the service to "rclone".
+
+1. Login to the cluster via SSH or using the Shell Access feature
+2. Add the remote system to rclone
+```bash
+rclone config
+```
+3. This will bring you into a text menu. rclone supports a wide variety of services. You'll find details on how to configure each of them, in their [setup guide](https://rclone.org/docs/#configure).
+
 ## Interactive Apps
 
 Directly from your browser, you can launch a virtual desktop, R Studio Server, and Jupyter Notebook. After launching an interactive app, you'll find the running session under "My Interactive Sessions". If needed, you can close your browser window and resume right where you left off (unless the session has reached the maximum runtime requested).

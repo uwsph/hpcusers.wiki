@@ -27,6 +27,7 @@ Slurm's interactive and batch tools share common arguments for specifying job pa
 | -N       | Nodes. This is the number of nodes you want the job spread across. For most interactive work, that would be 1 |
 | -c       | Cores. The number of CPU cores your job needs to run on. For a serial task, this is typically a single core. For parallel tasks, this could be as many as your job can efficiently use. |
 | --mem    | Memory or RAM. Specify the amount you need in (M)egabytes or (G)igabytes. |
+| -t       | Time. The maximum runtime for the job. Time can be selected using hours:minutes:seconds, days-hours, or minutes. |
 
 ## Interactive
 

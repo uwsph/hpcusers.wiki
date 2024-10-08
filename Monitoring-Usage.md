@@ -61,3 +61,21 @@ The utility will generate an output similar to the one below. At the top, is an 
 
   * Have a nice day!
 ```
+
+### Via OnDemand (Web Interface)
+
+OnDemand has views for both current job information, and the ability to query for past jobs. In addition to job specific resource usage, you can also get a view of overall cluster and node utilization.
+
+#### Currently Running Job
+
+1. Login to [Open OnDemand](https://ondemand.hpc.sph.washington.edu/) (requires Husky OnNet).
+2. From the "Jobs" menu, select "Active Jobs"
+3. If you have a large number of jobs, you can use the "Filter" field to narrow down the list.
+4. Click on the arrow adjacent to your job, to expand the view. From here, you'll see some details about the job (requested resources, nodes, account, etc). Near the bottom, will be a series of graphs showing the CPU and Memory utilization over time. You can also select "Detailed Metrics" for additional information.
+
+#### Already Completed Job
+
+1. Login to [Open OnDemand](https://ondemand.hpc.sph.washington.edu/) (requires Husky OnNet).
+2. From the "Jobs" menu, select "Job Stats Helper"
+3. In the text field, enter the Job ID.
+4. Click on the link provided, which will take you a detailed view of the job's resource utilization.

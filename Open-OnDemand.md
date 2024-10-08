@@ -24,6 +24,10 @@ rclone config
 
 Directly from your browser, you can launch a virtual desktop, R Studio Server, and Jupyter Notebook. After launching an interactive app, you'll find the running session under "My Interactive Sessions". If needed, you can close your browser window and resume right where you left off (unless the session has reached the maximum runtime requested).
 
+### R Studio Server
+
+### Jupyter Notebook
+
 ## Shell Access (Clusters > Shell Access)
 
 Shell Access is a browser based SSH client. You can either access it from the Clusters menu, or from within Files. When accessed from Files, the session will place you in the directory you have navigated to.

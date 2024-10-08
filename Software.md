@@ -14,7 +14,7 @@ Modules or environment modules enable you to load or unload software packages in
 | `module list`                         | List currently loaded Environment Modules |
 | `module load R/R-3.5.3`               | Loading an environment (adding the application or library to your path) |
 | `module unload R/R-3.5.3`             | Unloading an environment (removing an application or library from your path) |
-| `module help FishTaco/fishtaco-1.1.1` | Viewing an Environment Module's help information (not all environments contain help information) |
+| `module help R/R-3.5.3` | Viewing an Environment Module's help information (not all environments contain help information) |
 
 # Containers
 

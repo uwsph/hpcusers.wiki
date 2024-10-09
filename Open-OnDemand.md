@@ -30,6 +30,8 @@ Our R Studio Server application uses containers to package R, R Studio, and a ba
 
 ### Jupyter Notebook
 
+The Jupyter Notebook integration uses containers to package Python, Jupyter, and a base set of packages. Our application is designed to use containers from [Anaconda](https://www.anaconda.com/), or containers based on theirs. Thus, you can take one of their containers, customize it, and use it with OnDemand. Placing the container within your group's shared directory, will enable everyone in your group to share the same environment.
+
 ## Shell Access (Clusters > Shell Access)
 
 Shell Access is a browser based SSH client. You can either access it from the Clusters menu, or from within Files. When accessed from Files, the session will place you in the directory you have navigated to.

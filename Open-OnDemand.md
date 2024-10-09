@@ -26,6 +26,8 @@ Directly from your browser, you can launch a virtual desktop, R Studio Server, a
 
 ### R Studio Server
 
+Our R Studio Server application uses containers to package R, R Studio, and a base set of packages. The application is designed to use containers from the [Rocker Project](https://rocker-project.org/), or containers based on theirs. In other words, you can take one of their containers, customize it for your needs, and use it with OnDemand. And, if you place that custom container in your group's shared folder, then everyone within your group can use the same environment.
+
 ### Jupyter Notebook
 
 ## Shell Access (Clusters > Shell Access)

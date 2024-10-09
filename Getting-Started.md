@@ -1,6 +1,8 @@
-Requesting access, connection basics, etc.
+
 
 # Requesting Access
+
+Access to the SPH HPC environment is limited to members of the School of Public Health, and their sponsored collaborators. All users must have a UW NetID, Duo enabled and be eligible to use Husky OnNet VPN.
 
 # Getting Connected
 

@@ -8,7 +8,7 @@ TODO
 
 ## Getting Help
 
-TODO: Need to setup SPH IT help desktop.
+TODO: Need to setup SPH IT helpdesk.
 
 ## Additional Resources
 

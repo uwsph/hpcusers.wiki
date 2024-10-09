@@ -28,6 +28,17 @@ Directly from your browser, you can launch a virtual desktop, R Studio Server, a
 
 Our R Studio Server application uses containers to package R, R Studio, and a base set of packages. The application is designed to use containers from the [Rocker Project](https://rocker-project.org/), or containers based on theirs. In other words, you can take one of their containers, customize it for your needs, and use it with OnDemand. And, if you place that custom container in your group's shared folder, then everyone within your group can use the same environment.
 
+For example, to use the latest Rocker Project produced Docker container:
+
+1. Login to the cluster via SSH or Shell Access
+2. Request an interactive session
+3. Pull the latest container
+```bash
+apptainer pull docker://rocker/verse:latest
+```
+4. Login to OnDemand
+5. Select R Studio Server, and enter the path to your new container
+
 ### Jupyter Notebook
 
 The Jupyter Notebook integration uses containers to package Python, Jupyter, and a base set of packages. Our application is designed to use containers from [Anaconda](https://www.anaconda.com/), or containers based on theirs. Thus, you can take one of their containers, customize it, and use it with OnDemand. Placing the container within your group's shared directory, will enable everyone in your group to share the same environment.

@@ -31,7 +31,10 @@ Our R Studio Server application uses containers to package R, R Studio, and a ba
 For example, to use the latest Rocker Project produced Docker container:
 
 1. Login to the cluster via SSH or Shell Access
-2. Request an interactive session
+2. Request an interactive session (you'll need to adapt the account and partition to those you have access to)
+```bash
+salloc -A sph -p 12c128g -N 1 -c 1 --mem 4G -t 1:00:00
+```
 3. Pull the latest container
 ```bash
 apptainer pull docker://rocker/verse:latest
@@ -46,7 +49,10 @@ The Jupyter Notebook integration uses containers to package Python, Jupyter, and
 For example, to use the latest Anaconda produced Docker container:
 
 1. Login to the cluster via SSH or Shell Access
-2. Request an interactive session
+2. Request an interactive session (you'll need to adapt the account and partition to those you have access to)
+```bash
+salloc -A sph -p 12c128g -N 1 -c 1 --mem 4G -t 1:00:00
+```
 3. Pull the latest container
 ```bash
 apptainer pull docker://continuumio/anaconda3:latest

@@ -10,4 +10,7 @@ There are two main ways to get connected to the HPC environment. You can either 
 
 ## SSH
 
+For SSH access, you can use any SSH client you would like. Though, we recommend using the builtin SSH clients on both Windows and macOS. That said, many Windows users prefer to use PuTTY.
+
+
 ## OnDemand

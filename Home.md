@@ -22,7 +22,7 @@ TODO: Need to setup SPH IT helpdesk.
 * [Slurm Manuals](https://slurm.schedmd.com/man_index.html)
 * [Bioinformatics Workbook: SLURM](https://bioinformaticsworkbook.org/Appendix/Unix/01_slurm-basics.html)
 
-### Conda (including Anaconda and Miniconda)
+### Anaconda
 
 * [Conda User Guide](https://docs.conda.io/projects/conda/en/latest/user-guide/index.html)
 * [Using Bioconda](https://bioconda.github.io/)

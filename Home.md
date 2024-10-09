@@ -4,8 +4,11 @@ The SPH High Performance Computing system supports both interactive and batch co
 
 ## FAQ
 
+TODO
 
 ## Getting Help
+
+TODO: Need to setup SPH IT help desktop.
 
 ## Additional Resources
 

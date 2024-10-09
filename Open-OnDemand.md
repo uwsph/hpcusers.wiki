@@ -32,6 +32,17 @@ Our R Studio Server application uses containers to package R, R Studio, and a ba
 
 The Jupyter Notebook integration uses containers to package Python, Jupyter, and a base set of packages. Our application is designed to use containers from [Anaconda](https://www.anaconda.com/), or containers based on theirs. Thus, you can take one of their containers, customize it, and use it with OnDemand. Placing the container within your group's shared directory, will enable everyone in your group to share the same environment.
 
+For example, to use the latest Anaconda produced Docker container:
+
+1. Login to the cluster via SSH or Shell Access
+2. Request an interactive session
+3. Pull the latest container
+```bash
+apptainer pull docker://continuumio/anaconda3:latest
+```
+4. Login to OnDemand
+5. Select Jupyter Notebook, and enter the path to your new container
+
 ## Shell Access (Clusters > Shell Access)
 
 Shell Access is a browser based SSH client. You can either access it from the Clusters menu, or from within Files. When accessed from Files, the session will place you in the directory you have navigated to.

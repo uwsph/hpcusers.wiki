@@ -30,8 +30,19 @@ Modules or environment modules enable you to load or unload software packages in
 
 1. Login to the cluster, either SSH or Shell Access
 2. Request an interactive session on a compute node
+```bash
+salloc -A sph -p 12c128g -N 1 -c 1 --mem 4G -t 2:00:00
+```
 3. Build a definition file (for example rstudio_custom.def) for the new container. We'll base it on an existing container.
+```
+Bootstrap: docker
+From: rocker/verse:4.4.1
+
+%post
+        apt -y update
+        apt -y install wget
+```
 4. Use Apptainer to build it
-
-
-
+```bash
+apptainer build rstudio_custom.sif rstudio_custom.def
+```

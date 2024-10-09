@@ -1,5 +1,7 @@
 * [Home](https://github.com/uwsph/hpcusers/wiki)
 * [Getting Started](https://github.com/uwsph/hpcusers/wiki/Getting-Started)
+  * [Requesting Access](https://github.com/uwsph/hpcusers/wiki/Getting-Started#requesting-access)
+  * [Getting Connected](https://github.com/uwsph/hpcusers/wiki/Getting-Started#getting-connected)
 * [Open OnDemand](https://github.com/uwsph/hpcusers/wiki/Open-OnDemand)
   * [File Manager](https://github.com/uwsph/hpcusers/wiki/Open-OnDemand#file-manager-files)
   * [Interactive Apps](https://github.com/uwsph/hpcusers/wiki/Open-OnDemand#interactive-apps)

@@ -24,3 +24,7 @@ jtyocum@sph-login0:~$
 ```
 
 ## OnDemand
+
+For OnDemand access, you need to use an up to date web browser. We recommend using Chrome, Edge, or Firefox for the best experience. Accessing OnDemand works just like any other UW web application. You'll receive a UW Weblogin prompt, including the standard Duo 2FA request.
+
+To login, visit [https://ondemand.hpc.sph.washington.edu/](https://ondemand.hpc.sph.washington.edu/).

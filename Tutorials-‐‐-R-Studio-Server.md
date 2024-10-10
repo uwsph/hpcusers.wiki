@@ -29,3 +29,34 @@ When working on a computing cluster, it's important to consider the size of your
 | Number of hours          | 2 | Maximum runtime. Your job will stop automatically when this is reached.
 | Partition to run in      | 12c128g | The hardware type for your job (you may need to change this based on what you have access to |
 | Account to run job under | sph | This is the account that sponsors your cluster access (you may need to change this) |
+
+3. Click on the "Launch" button, to request a session
+4. You should see a list of jobs, with yours at the top. When it turns green, you should have a "Connect to RStudio Server" button. Click it.
+5. A new browser tab should open, taking you to a familiar R Studio workspace.
+
+## Installing R Packages
+
+The R Studio container has a large number of commonly requested R packages. In this case, the container has a selection of packages from the Tidyverse, as well as common geospatial packages. However, you're not limited to the packages built into the container. You can easily install new ones, if they don't require additional system libraries. Let's try installing the package "here".
+
+1. In the lower or possibly left portion of the screen, should be an R console.
+2. At the console, enter the following:
+```R
+install.packages('here')
+```
+3. If you receive a prompt to select a mirror, choose "0-Cloud" (it'll be near the top of the list).
+4. As the install runs, you should see something like the following:
+```
+> install.packages('here')
+Installing package into ‘/home/users/jtyocum/R/x86_64-pc-linux-gnu-library/4.4’
+(as ‘lib’ is unspecified)
+trying URL 'https://p3m.dev/cran/__linux__/jammy/latest/src/contrib/here_1.0.1.tar.gz'
+Content type 'binary/octet-stream' length 53480 bytes (52 KB)
+==================================================
+downloaded 52 KB
+
+* installing *binary* package ‘here’ ...
+* DONE (here)
+
+The downloaded source packages are in
+	‘/tmp/RtmpHqPOOW/downloaded_packages’
+```

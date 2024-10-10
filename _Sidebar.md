@@ -20,3 +20,4 @@
   * [Base](https://github.com/uwsph/hpcusers/wiki/Software#base)
   * [Modules](https://github.com/uwsph/hpcusers/wiki/Software#modules)
   * [Containers](https://github.com/uwsph/hpcusers/wiki/Software#containers)
+* [Tutorials](Tutorials)

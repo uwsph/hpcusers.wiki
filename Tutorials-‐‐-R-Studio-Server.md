@@ -60,3 +60,11 @@ downloaded 52 KB
 The downloaded source packages are in
 	‘/tmp/RtmpHqPOOW/downloaded_packages’
 ```
+
+## Ending your session
+
+Once your done, it's a good idea to properly exit your session. This will free up the computing resources immediately, allowing others to use them.
+
+1. In the upper right corner, click on the red button. When you mouse over it, you'll see a message about ending your session.
+2. Your browser should have returned to the OnDemand tab, title "My Interactive Sessions". If it didn't, please go to that tab.
+3. Click on the red "Delete" button for the R Studio session. This will terminate the session, and free up the resources.

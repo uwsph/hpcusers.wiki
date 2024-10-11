@@ -18,7 +18,7 @@ Once connected to the VPN, using your SSH client, connect to `login.hpc.sph.wash
 
 ## Converting the Container
 
-1. Request an interactive session on a compute node. You'll want change the account (sph), and partition (12c128g) to reflect those that you have access to.
+1. Request an interactive session on a compute node. Converting a container isn't typically resource intensive, so we'll request 1 node (-N), 1 CPU core (-c), 4GB of RAM (--mem) and 2 hours of runtime (-t). You'll want change the account (-A sph), and partition (-p 12c128g) to reflect those that you have access to.
 ```bash
 salloc -A sph -p 12c128g -N 1 -c 1 --mem 4G -t 2:00:00
 ```

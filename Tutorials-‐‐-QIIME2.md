@@ -42,3 +42,8 @@ Writing manifest to image destination
 2024/10/11 09:01:58  info unpack layer: sha256:a34e9b8a4f34bada507afaeda33966922f2f60367304effe161eca37d946bc55
 INFO:    Creating SIF file...
 ```
+When the process finishes, you should have an Apptainer image `amplicon_2024.5.sif` of the Docker container.
+3. You can verify that the process worked, with:
+```
+apptainer run -B $(pwd):/data amplicon_2024.5.sif qiime
+```

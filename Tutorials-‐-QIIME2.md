@@ -103,3 +103,15 @@ Commands:
   taxa                Plugin for working with feature taxonomy annotations.
   vsearch             Plugin for clustering and dereplicating with vsearch.
 ```
+
+## Ending your session
+
+Once your done, it's a good idea to properly exit your session. This will free up the computing resources immediately, allowing others to use them.
+
+At the shell prompt, enter the `exit` command. After running, you should see an output similar to the following:
+```
+exit
+salloc: Relinquishing job allocation 229
+salloc: Job allocation 229 has been revoked.
+jtyocum@sph-login0:~$ 
+```

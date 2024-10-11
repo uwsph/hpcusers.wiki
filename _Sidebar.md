@@ -21,5 +21,5 @@
   * [Modules](Software#modules)
   * [Containers](Software#containers)
 * [Tutorials](Tutorials)
-  * [R Studio Server](Tutorials---R-Studio-Server)
+  * [R Studio Server](Tutorials-‐-R-Studio-Server)
   * [QIIME 2](Tutorials-‐-QIIME2)

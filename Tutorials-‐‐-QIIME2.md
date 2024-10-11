@@ -26,3 +26,19 @@ salloc -A sph -p 12c128g -N 1 -c 1 --mem 4G -t 2:00:00
 ```bash
 apptainer pull docker://quay.io/qiime2/amplicon:2024.5
 ```
+As the command runs, you should see a status output appear. It'll look something like:
+```
+INFO:    Converting OCI blobs to SIF format
+INFO:    Starting build...
+Copying blob 534fa1df7054 done   | 
+Copying blob 7e8b39fc3597 done   | 
+Copying blob a34e9b8a4f34 done   | 
+Copying blob 64441255033a done   | 
+Copying config c54069c148 done   | 
+Writing manifest to image destination
+2024/10/11 09:01:42  info unpack layer: sha256:7e8b39fc359757df5d27446bf6acae9b69fa5549e0cc293522a40c6aafad802f
+2024/10/11 09:01:44  info unpack layer: sha256:534fa1df7054c6daf1ca1048e5192867c94f9d0752dae314fc2b70d17ea5aee2
+2024/10/11 09:01:49  info unpack layer: sha256:64441255033a114d47e741ba12cdc8d0bd92d4b764f087256ff9328a47fd946b
+2024/10/11 09:01:58  info unpack layer: sha256:a34e9b8a4f34bada507afaeda33966922f2f60367304effe161eca37d946bc55
+INFO:    Creating SIF file...
+```

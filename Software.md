@@ -1,7 +1,7 @@
 The cluster has a selection of preinstalled software, ranging from data analysis tools to compilers. Software is installed into the base system, environment modules, and containers. Users and groups needing software that isn't already provided are encouraged to use containers to package their tools. Alternatively, you could install software directly into your home directory or project folder. If you'd like to see something added to the base system, or other managed software, please contact IT for assistance.
 
 > [!NOTE]
-> Containers (Apptainer) is the recommended way for users to install software. It simplifies dependency management, and makes your software more portable.
+> Containers (Apptainer) are the recommended way for users to install software. It simplifies dependency management, and makes your software more portable.
 
 # Base
 

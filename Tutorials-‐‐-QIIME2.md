@@ -7,6 +7,7 @@ For this tutorial you'll need the following:
 * An account on the SPH HPC environment
 * Husky OnNet VPN (Big IP Edge Client)
 * An SSH client
+* Basic familiarity with a Linux command line
 
 ## Connecting
 

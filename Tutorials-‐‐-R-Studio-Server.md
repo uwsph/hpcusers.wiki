@@ -10,6 +10,11 @@ For this tutorial you'll need the following:
 
 ## Connecting
 
+1. If not already installed. You'll need the Husky OnNet VPN client. For SPH provided computers, this should already be installed. For non-SPH systems, you'll need to download the [installer from UW-IT](https://itconnect.uw.edu/tools-services-support/networks-connectivity/husky-onnet/installing-configuring-and-using-husky-onnet/)
+2. TODO add VPN setup....
+
+Once connected to the VPN, using your browser, go to [https://ondemand.hpc.sph.washington.edu/](https://ondemand.hpc.sph.washington.edu/). If you have an existing UW Weblogin session, it should login automatically.
+
 ## Transferring Data
 
 For this tutorial, we won't go in depth on transferring data to / from the cluster. With the cluster you have several options for moving your data, largely dependent on where it currently exists. In most cases, you'll want to use SFTP or if you only have a couple files, you could use the file manager within OnDemand.

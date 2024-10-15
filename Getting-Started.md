@@ -6,7 +6,7 @@ Access to the SPH HPC environment is limited to members of the School of Public 
 
 # Getting Connected
 
-There are two main ways to get connected to the HPC environment. You can either connect via SSH or using a web browser (OnDemand). In both cases, you'll need to be connected to the HPC environment's Husky OnNet VPN instance.
+There are two main ways to get connected to the HPC environment. You can either connect via SSH or using a web browser (OnDemand). In both cases, you'll need to be connected to the HPC environment's Husky OnNet VPN [instance](https://dept-huskyonnet.uw.edu/sph-hpc).
 
 ## SSH
 

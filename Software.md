@@ -27,7 +27,7 @@ Modules or environment modules enable you to load or unload software packages in
 |-----------------------------------------------------|------------|
 | `apptainer pull docker://rocker/verse:4.4.1`        | Download the Rocker/Verse (version 4.4.1) container from Dockerhub |
 | `apptainer exec ./rocker_verse_4.4.1.sif /bin/bash` | Run Bash within the container |
-| `apptainer build rstudio_custom.sif rstudio_custom.def` | Build a container based on the rstudion_custom.def definition file |
+| `apptainer build rstudio_custom.sif rstudio_custom.def` | Build a container based on the rstudio_custom.def definition file |
 
 ## Example: Custom R Studio Container
 
